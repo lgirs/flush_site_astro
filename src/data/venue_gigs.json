@@ -1,146 +1,14 @@
 [
   {
-    "date": "2026-12-03",
-    "city": "Helsinki",
-    "venue": "Bar Loose",
-    "title": "THE DAZEHEAD / THE EXPECTED",
-    "genre": "Rock",
-    "ticket_link": "https://barloose.com/live/pretty-marc-the-expected/",
-    "price": "9€",
-    "event_type": "live_music",
-    "reasoning": "Listed as a live performance by bands at a rock venue.",
-    "source_venue": "Bar Loose"
-  },
-  {
-    "date": "2026-12-03",
-    "city": "Helsinki",
-    "venue": "Semifinal",
-    "title": "Club Eternal Flame",
-    "genre": "Unknown",
-    "ticket_link": "https://tavastiaklubi.fi/events/2026-12-03/club-eternal-flame/119867/",
-    "price": "10 € / 12 €",
-    "event_type": "live_music",
-    "reasoning": "Club night with musical focus, labeled as live_music per instructions.",
-    "source_venue": "Semifinal"
-  },
-  {
-    "date": "2026-12-03",
-    "city": "Helsinki",
-    "venue": "Kuudes Linja",
-    "title": "LAVINA (RS)",
-    "genre": "Live Music",
-    "ticket_link": "https://gotobeat.com/gig/lavina-live-in-helsinki-Jp/",
-    "price": "30,25 €",
-    "event_type": "live_music",
-    "reasoning": "The event features live performances by Lavina and Numento.",
-    "source_venue": "Kuudes Linja"
-  },
-  {
-    "date": "2026-12-03",
-    "city": "Helsinki",
-    "venue": "Lepakkomies",
-    "title": "Sir Liselot Band + Levoton Elämä + Stinkbird",
-    "genre": "Rock / Indie",
-    "ticket_link": null,
-    "price": "6-10€",
-    "event_type": "live_music",
-    "reasoning": "Live music event featuring multiple bands performing.",
-    "source_venue": "Lepakkomies"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Bar Loose",
-    "title": "Airi’s w/ Michel 11",
-    "genre": "Unknown",
-    "ticket_link": "https://barloose.com/live/airis-w-michel-11/",
-    "price": "12€",
-    "event_type": "live_music",
-    "reasoning": "Listed under live gig section with artist names.",
-    "source_venue": "Bar Loose"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Semifinal",
-    "title": "LEFT",
-    "genre": "Unknown",
-    "ticket_link": "https://tavastiaklubi.fi/events/2026-12-04/left/121556/",
-    "price": "12 € / 15 €",
-    "event_type": "live_music",
-    "reasoning": "Band or artist performance listed as a gig.",
-    "source_venue": "Semifinal"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Kuudes Linja",
-    "title": "ALKUILLAN KONSERTTI: VACUOUS (UK) + DOME RUNNER + THROAT + SISAR",
-    "genre": "Metal / Underground",
-    "ticket_link": "https://www.tiketti.fi/vacuous-uk-dome-runner-throat-sisar-kuudes-linja-helsinki-lippuja/121140",
-    "price": "20 €",
-    "event_type": "live_music",
-    "reasoning": "The title includes 'ALKUILLAN KONSERTTI' and lists multiple live metal/noise bands.",
-    "source_venue": "Kuudes Linja"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Lepakkomies",
-    "title": "Rearviewmirror – A Tribute to Pearl Jam",
-    "genre": "Grunge / Rock",
-    "ticket_link": "https://www.tiketti.fi/rearviewmirror-a-tribute-to-pearl-jam-lepakkomies-helsinki-lippuja/121669",
-    "price": "12€/14€",
-    "event_type": "live_music",
-    "reasoning": "Tribute band concert dedicated to Pearl Jam.",
-    "source_venue": "Lepakkomies"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Olarin Panimo",
-    "title": "Echo Is Your Love, Silver Falcons, Ciao Babes",
-    "genre": "Indie Rock",
-    "ticket_link": "https://olarinpanimo.fi/tapahtuma/echo-is-your-love-silver-falcons-ciao-babes/",
-    "price": null,
-    "event_type": "live_music",
-    "reasoning": "Multiple musical artists performing live.",
-    "source_venue": "Olarin Panimo"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Tallinn",
-    "venue": "Klubi Tapper",
-    "title": "Storm Over Tallinn Metal Festival",
-    "genre": "Metal",
-    "ticket_link": "https://fienta.com/storm-over-tallinn",
-    "price": "20€",
-    "event_type": "live_music",
-    "reasoning": "The event is explicitly described as a metal festival featuring multiple live bands (Lavina, Bloody Falls, Numento, Ampest).",
-    "source_venue": "Tapper"
-  },
-  {
-    "date": "2026-12-04",
-    "city": "Helsinki",
-    "venue": "Club Underground",
-    "title": "West Helsinki hard rock club: Rylos, Dreadsight, Nuutti Hannula radianssi",
-    "genre": "Hard Rock",
-    "ticket_link": null,
-    "price": "10 €",
-    "event_type": "live_music",
-    "reasoning": "Listed as a hard rock club featuring named live bands (Rylos, Dreadsight, Nuutti Hannula radianssi).",
-    "source_venue": "Club Underground"
-  },
-  {
     "date": "2026-12-05",
     "city": "Helsinki",
     "venue": "Bar Loose",
     "title": "See You In Hell: Krypts, Pestigore, Vermithor",
-    "genre": "Metal",
+    "genre": "Death Metal",
     "ticket_link": "https://barloose.com/live/see-you-in-hell-krypts-pestigore-vermithor/",
     "price": "17€",
     "event_type": "live_music",
-    "reasoning": "Metal club night featuring multiple live bands.",
+    "reasoning": "Multiple metal bands performing live.",
     "source_venue": "Bar Loose"
   },
   {
@@ -148,11 +16,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: HELSINKI ILMAN NATSEJA 10 V",
-    "genre": "Alternative / Indie",
+    "genre": "Indie / Rock / Alternative",
     "ticket_link": "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348",
-    "price": "15 €",
+    "price": "15€",
     "event_type": "live_music",
-    "reasoning": "An anniversary concert event featuring multiple live bands such as Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, and Orvokki.",
+    "reasoning": "An anniversary concert featuring multiple live acts (Kukkatalo, Asla Jo, Mary Ann Hawkins, Teini-Pää, Orvokki).",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -160,11 +28,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "TOXIC CLUB VOL. 100: Kryptareflat + Refusal + Kantamus + Surya",
-    "genre": "Metal / Hardcore",
-    "ticket_link": null,
+    "genre": "Punk Rock",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/toxic-club-vol-100-kryptareflat-refusal-kantamus-surya/",
     "price": "10€",
     "event_type": "live_music",
-    "reasoning": "Club event featuring multiple live metal/hardcore bands.",
+    "reasoning": "Featured multiple live punk/metal bands performing on stage.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -176,7 +44,7 @@
     "ticket_link": "https://www.facebook.com/events/1667008508410079",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Doom metal festival/event featuring live bands Diablerie, Disgrave, and Forever Failures.",
+    "reasoning": "Doom metal themed live event featuring three bands.",
     "source_venue": "Skenesali"
   },
   {
@@ -188,7 +56,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features named live metal bands performing on stage.",
+    "reasoning": "Listed with multiple metal bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -196,11 +64,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "HELSINKI ILMAN NATSEJA 10 V -JATKOT",
-    "genre": "Alternative / Hip Hop / Electronic",
+    "genre": "Hip Hop / Electronic / Indie",
     "ticket_link": "https://www.tiketti.fi/helsinki-ilman-natseja-10v-kuudes-linja-helsinki-lippuja/122348",
-    "price": "15 €",
+    "price": "15€",
     "event_type": "live_music",
-    "reasoning": "Continuation of the anniversary event featuring live sets by good boys, Malla, Laineen Kasperi, F, and Nicce & The Whiskars.",
+    "reasoning": "Continuation event featuring live performances by good boys, Malla, Laineen Kasperi, F, Nicce & The Whiskars.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -208,11 +76,23 @@
     "city": "Helsinki",
     "venue": "Bar Loose",
     "title": "PJK Klubi: Aarnin Ajatukset, This Moody Sky Today (Joni Mitchell -tribuutti), LANSSI!",
-    "genre": "Tribute / Folk Rock",
+    "genre": "Indie / Tribute",
     "ticket_link": "https://barloose.com/live/pjk-klubi-aarnin-ajatukset-this-moody-sky-today-joni-mitchell-tribuutti-lanssi/",
     "price": "Vapaa pääsy!",
     "event_type": "live_music",
-    "reasoning": "Club event featuring multiple live acts and a tribute performance.",
+    "reasoning": "Live music club featuring bands and a tribute act.",
+    "source_venue": "Bar Loose"
+  },
+  {
+    "date": "2026-12-09",
+    "city": "Helsinki",
+    "venue": "Bar Loose",
+    "title": "SINTONEN & SAKARAT, SIMPPA & NEUKUT, ASPESTI, HÖLYNPÖLYÄ",
+    "genre": "Rock",
+    "ticket_link": "https://barloose.com/live/sintonen-sakarat-simppa-neukut-aspesti-holynpoly/",
+    "price": "8€",
+    "event_type": "live_music",
+    "reasoning": "Multiple live artists and bands performing.",
     "source_venue": "Bar Loose"
   },
   {
@@ -220,11 +100,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "Rebo + Rattleshake + Tiny Sequoia",
-    "genre": "Rock / Indie",
-    "ticket_link": null,
+    "genre": "Indie Rock",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/rebo-rattleshake-tiny-sequoia/",
     "price": "5€",
     "event_type": "live_music",
-    "reasoning": "Live music show featuring three performing acts.",
+    "reasoning": "A lineup of multiple live musical acts.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -232,11 +112,11 @@
     "city": "Helsinki",
     "venue": "Bar Loose",
     "title": "Kuunpimennys, Toukokuu, liljalilja",
-    "genre": "Indie / Rock",
+    "genre": "Indie Rock",
     "ticket_link": "https://barloose.com/live/kuunpimennys-toukokuu-liljalilja/",
     "price": "8€",
     "event_type": "live_music",
-    "reasoning": "Multiple artist names indicate a live band gig.",
+    "reasoning": "Live band performances.",
     "source_venue": "Bar Loose"
   },
   {
@@ -244,11 +124,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "Hulda Huima 15v. Juhlakeikka + Poni",
-    "genre": "Indie / Folk",
-    "ticket_link": null,
+    "genre": "Indie Pop",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/hulda-huima-15v-juhlakeikka-poni/",
     "price": "10-20€",
     "event_type": "live_music",
-    "reasoning": "Anniversary live concert ('juhlakeikka') featuring Hulda Huima and Poni.",
+    "reasoning": "Anniversary gig ('juhlakeikka') featuring live artists.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -256,11 +136,11 @@
     "city": "Helsinki",
     "venue": "Olarin Panimo",
     "title": "Aivolävistys, Teresa Banks, Tackle (DK)",
-    "genre": "Punk/Rock",
+    "genre": "Punk / Rock",
     "ticket_link": "https://olarinpanimo.fi/tapahtuma/aivolavistys-teresa-banks-tackle-dk/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Lineup of punk/rock bands performing live.",
+    "reasoning": "Features multiple live bands performing (Aivolävistys, Teresa Banks, Tackle).",
     "source_venue": "Olarin Panimo"
   },
   {
@@ -268,11 +148,11 @@
     "city": "Helsinki",
     "venue": "Bar Loose",
     "title": "Kill With Cover plays Manowar & BoneButton plays Iron Maiden",
-    "genre": "Heavy Metal / Cover",
+    "genre": "Heavy Metal",
     "ticket_link": "https://barloose.com/live/kill-with-cover-plays-manowar-bonebutton-plays-iron-maiden/",
     "price": "14€",
     "event_type": "live_music",
-    "reasoning": "Tribute/cover bands playing live heavy metal music.",
+    "reasoning": "Cover bands playing live heavy metal music.",
     "source_venue": "Bar Loose"
   },
   {
@@ -280,11 +160,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: VILLE1000000 + R1",
-    "genre": "Alternative / Indie",
+    "genre": "Alternative",
     "ticket_link": "https://www.tiketti.fi/ville1000000-r1-kuudes-linja-helsinki-lippuja/121416",
-    "price": "14 €",
+    "price": "14€",
     "event_type": "live_music",
-    "reasoning": "An early evening concert featuring live acts ville1000000 and r1.",
+    "reasoning": "An early evening concert featuring live artists ville1000000 and r1.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -292,11 +172,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "Piritori Debauchery: Hoc est Bellum + Aamutähti + Hautaveri + Earthly Form",
-    "genre": "Punk / HC",
-    "ticket_link": null,
+    "genre": "Metal / Hardcore",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/piritori-debauchery-hoc-est-bellum-aamutahti-hautaveri-earthly-form/",
     "price": "10€",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring multiple underground bands.",
+    "reasoning": "A club night featuring multiple live underground bands.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -305,7 +185,7 @@
     "venue": "Lepakkomies",
     "title": "Destination Hardcore: Derailment",
     "genre": "Hardcore Punk",
-    "ticket_link": null,
+    "ticket_link": "https://www.lepis.fi/tapahtumat/destination-hardcore-derailment/",
     "price": "10€",
     "event_type": "live_music",
     "reasoning": "Hardcore club event featuring live band Derailment.",
@@ -320,7 +200,7 @@
     "ticket_link": "https://www.facebook.com/events/1355100016439358",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "The event features two bands (Nyrkkitappelu, Rustopora) performing live music, typical of punk rock acts in this venue.",
+    "reasoning": "Listed bands performing live music at the venue. Nyrkkitappelu is a well-known Finnish punk band.",
     "source_venue": "Skenesali"
   },
   {
@@ -328,11 +208,11 @@
     "city": "Helsinki",
     "venue": "Bar Loose",
     "title": "Vainoa 10v. w/ Surut, Vvorse, Svarta Havet",
-    "genre": "Underground / Rock",
+    "genre": "Punk / Metal",
     "ticket_link": "https://barloose.com/live/vainoa-10v-w-surut-vvorse-svarta-havet/",
     "price": "12€",
     "event_type": "live_music",
-    "reasoning": "An anniversary party featuring multiple live bands (Surut, Vvorse, Svarta Havet).",
+    "reasoning": "Anniversary party featuring multiple live bands.",
     "source_venue": "Bar Loose"
   },
   {
@@ -342,9 +222,9 @@
     "title": "ALKUILLAN KONSERTTI: JESS BY THE LAKE (LEVYJULKKARIT) + POHJOLAN ILMARI (LP-JULKKARIT)",
     "genre": "Rock / Metal / Folk",
     "ticket_link": "https://www.tiketti.fi/jess-by-the-lake-pohjolan-ilmari-kuudes-linja-helsinki-lippuja/121023",
-    "price": "20 €",
+    "price": "20€",
     "event_type": "live_music",
-    "reasoning": "An album release concert featuring live performances by Jess By The Lake and Pohjolan Ilmari.",
+    "reasoning": "Album release concert featuring live performances by Jess By The Lake and Pohjolan Ilmari.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -352,11 +232,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "FI/LV METAL MADNESS: Iron Wings (LV) + Barrel + Ratbreed",
-    "genre": "Metal",
-    "ticket_link": null,
+    "genre": "Heavy Metal",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/fi-lv-metal-madness-iron-wings-lv-barrel-ratbreed/",
     "price": "10€",
     "event_type": "live_music",
-    "reasoning": "Metal music club night featuring international and local metal bands.",
+    "reasoning": "Metal music event featuring international and local live metal bands.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -364,35 +244,71 @@
     "city": "Vantaa",
     "venue": "Skenesali",
     "title": "Aatulove + Jemina",
-    "genre": "Unknown",
+    "genre": "Indie / Pop",
     "ticket_link": "https://www.facebook.com/events/1051509883899209",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Features musical artists performing live at the venue.",
+    "reasoning": "Live music concert featuring two performing acts.",
     "source_venue": "Skenesali"
+  },
+  {
+    "date": "2026-12-12",
+    "city": "Helsinki",
+    "venue": "Club Underground",
+    "title": "Reserved for death",
+    "genre": "Unknown",
+    "ticket_link": null,
+    "price": null,
+    "event_type": "live_music",
+    "reasoning": "Implies a death/metal themed music event based on venue context and wording.",
+    "source_venue": "Club Underground"
+  },
+  {
+    "date": "2026-12-16",
+    "city": "Helsinki",
+    "venue": "Bar Loose",
+    "title": "Tappajatomaatit, Pakotie, Rähinäremmi",
+    "genre": "Punk Rock",
+    "ticket_link": "https://barloose.com/live/tappajatomaatit-pakotie-rahinaremmi/",
+    "price": "8€",
+    "event_type": "live_music",
+    "reasoning": "Multiple live punk/rock bands performing.",
+    "source_venue": "Bar Loose"
   },
   {
     "date": "2026-12-16",
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "ALT XMAS: Morimus + Safety Jacket (UK) + Cave Moss",
-    "genre": "Alternative / Rock",
-    "ticket_link": null,
+    "genre": "Alternative / Underground",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/alt-xmas-morimus-safety-jacket-uk-cave-moss/",
     "price": "5-10€",
     "event_type": "live_music",
-    "reasoning": "Alternative Christmas live music event with multiple bands.",
+    "reasoning": "Live music concert featuring multiple alternative/punk bands.",
     "source_venue": "Lepakkomies"
+  },
+  {
+    "date": "2026-12-17",
+    "city": "Helsinki",
+    "venue": "Bar Loose",
+    "title": "Northwind, Verikotka, Ignis Eternum",
+    "genre": "Metal",
+    "ticket_link": "https://barloose.com/live/northwind-verikotka-ignis-eternum/",
+    "price": "10€",
+    "event_type": "live_music",
+    "reasoning": "Live metal bands performing.",
+    "source_venue": "Bar Loose"
   },
   {
     "date": "2026-12-17",
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "Blue Bear Records, Stiletti & Xonoring – BLUE XMAS -PIKKUJOULUT",
-    "genre": "Alternative / Independent",
-    "ticket_link": null,
+    "genre": "Alternative",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/blue-bear-records-stiletti-xonoring-blue-xmas-pikkujoulut/",
     "price": "15€",
     "event_type": "live_music",
-    "reasoning": "Christmas party event hosted by a record label featuring musical acts.",
+    "reasoning": "Record label Christmas party featuring live acts and artists.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -400,11 +316,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: LUXURY TOYS (LEVYJULKKARIT) + JANN WILDE & THE NEON COMETS",
-    "genre": "Rock / Pop",
+    "genre": "Rock",
     "ticket_link": "https://www.tiketti.fi/luxury-toys-levyjulkkarit-kuudes-linja-helsinki-lippuja/118661",
-    "price": "14 €",
+    "price": "14€",
     "event_type": "live_music",
-    "reasoning": "An album release concert with live performances by Luxury Toys and Jann Wilde & The Neon Comets.",
+    "reasoning": "Album release concert with live bands Luxury Toys and Jann Wilde & The Neon Comets.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -413,10 +329,10 @@
     "venue": "Lepakkomies",
     "title": "Pelko + Pepita Vanni + Akseli Hiltunen & Kanssaloisaktivistit",
     "genre": "Indie / Alternative",
-    "ticket_link": null,
+    "ticket_link": "https://www.lepis.fi/tapahtumat/pelko-pepita-vanni-akseli-hiltunen-kanssaloisaktivistit/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Live music showcase with several performing artists.",
+    "reasoning": "Concert featuring multiple live singer-songwriters and bands.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -424,23 +340,23 @@
     "city": "Helsinki",
     "venue": "Olarin Panimo",
     "title": "Turbojugend Pohjois-Haaga 10-vuotta",
-    "genre": "Rock",
+    "Genre": "Rock",
     "ticket_link": "https://olarinpanimo.fi/tapahtuma/turbojugend-pohjois-haaga-10-vuotta/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Anniversary party for a notable rock music fan chapter (Turbojugend), categorized as live_music per instructions.",
+    "reasoning": "Anniversary party of Turbojugend (subculture/music fan club chapter), which typically involves live music/concert celebrations.",
     "source_venue": "Olarin Panimo"
   },
   {
     "date": "2026-12-19",
     "city": "Helsinki",
     "venue": "Kuudes Linja",
-    "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE (JULKKARIT & KAHDEN SETIN ERIKOISKEIKKA)",
+    "title": "ALKUILLAN KONSERTTI: T.JARVA & THE DARK PLACE",
     "genre": "Rock",
     "ticket_link": "https://www.tiketti.fi/t-jarva-the-dark-place-kuudes-linja-helsinki-lippuja/121337",
-    "price": "18 €",
+    "price": "18€",
     "event_type": "live_music",
-    "reasoning": "A special release concert featuring a live two-set performance by T.Jarva & The Dark Place.",
+    "reasoning": "Special two-set live concert by T.Jarva & The Dark Place.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -448,11 +364,11 @@
     "city": "Helsinki",
     "venue": "Lepakkomies",
     "title": "L’Appel du Vide Presents: MNGLXMPLR + Der Bürokrat + Lola Kumtus + L’Appel du Vide DJ’s",
-    "genre": "Electronic / Experimental / Industrial",
-    "ticket_link": null,
+    "genre": "Experimental / Electronic",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/lappel-du-vide-presents-mnglxmplr-der-burokrat-lola-kumtus-lappel-du-vide-djs/",
     "price": "15-20€",
     "event_type": "live_music",
-    "reasoning": "Event featuring live electronic/experimental acts alongside DJs.",
+    "reasoning": "Event featuring live experimental acts alongside DJs.",
     "source_venue": "Lepakkomies"
   },
   {
@@ -460,11 +376,11 @@
     "city": "Helsinki",
     "venue": "Olarin Panimo",
     "title": "DEATH DOOM NIGHT: Scumripper, Kahtia, Mutant & Hekatoxen",
-    "genre": "Death Doom Metal",
+    "genre": "Death Metal / Doom Metal",
     "ticket_link": "https://olarinpanimo.fi/tapahtuma/19-12-death-doom-night-scumripper-kahtia-mutant-hekatoxen/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Metal club night featuring multiple death/doom metal live bands.",
+    "reasoning": "Metal club night featuring live bands Scumripper, Kahtia, Mutant, and Hekatoxen.",
     "source_venue": "Olarin Panimo"
   },
   {
@@ -472,11 +388,11 @@
     "city": "Vantaa",
     "venue": "Skenesali",
     "title": "Koukeroisuus on kivaa -klubi vol. 2: Overhead, Misty Mountain Foundation, Featherfoot",
-    "genre": "Rock / Prog Rock",
+    "genre": "Progressive Rock / Metal",
     "ticket_link": "https://www.facebook.com/events/974927712319492",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Explicitly structured as a club featuring multiple live bands (Overhead, Misty Mountain Foundation, Featherfoot).",
+    "reasoning": "Club event explicitly featuring named live bands (Overhead, Misty Mountain Foundation, Featherfoot).",
     "source_venue": "Skenesali"
   },
   {
@@ -488,79 +404,127 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features multiple live metal bands.",
+    "reasoning": "Multiple metal bands performing live.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2026-12-22",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "ANI - Akustinen Ilta",
     "genre": "Acoustic Pop",
     "ticket_link": "https://tavastiaklubi.fi/events/2026-12-22/ani-akustinen-ilta/122634/",
-    "price": "22 € / 24 €",
+    "price": "22 €",
     "event_type": "live_music",
-    "reasoning": "ANI performing an acoustic evening concert.",
+    "reasoning": "ANI performing an acoustic evening concert, categorized as live music.",
     "source_venue": "Semifinal"
   },
   {
     "date": "2026-12-26",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Kosto (EP-julkkarit), Arseeni",
-    "genre": "Punk / Hardcore",
+    "genre": "Punk / Rock",
     "ticket_link": "https://tavastiaklubi.fi/events/2026-12-26/kosto-ep-julkkarit-arseeni/121117/",
-    "price": "14 € / 16 €",
+    "price": "14 €",
     "event_type": "live_music",
-    "reasoning": "EP release show (julkkarit) featuring live bands Kosto and Arseeni.",
+    "reasoning": "EP release show (EP-julkkarit) featuring bands Kosto and Arseeni.",
     "source_venue": "Semifinal"
   },
   {
     "date": "2026-12-30",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Hauta Wizard, E. Sydänpuu & Veren Vangit",
-    "genre": "Metal / Rock",
+    "genre": "Metal / Folk / Rock",
     "ticket_link": "https://tavastiaklubi.fi/events/2026-12-30/hauta-wizard-e-sydanpuu-veren-vangit/122680/",
-    "price": "14 € / 16 €",
+    "price": "14 €",
     "event_type": "live_music",
-    "reasoning": "Multiple live bands performing.",
+    "reasoning": "Live gig featuring multiple bands/artists.",
+    "source_venue": "Semifinal"
+  },
+  {
+    "date": "2026-12-30",
+    "city": "Helsinki",
+    "venue": "Lepakkomies",
+    "title": "Back to Plan A – Benefit Show: Naakka + Aus Tears + Ewiges Feuer",
+    "genre": "Punk / Hardcore",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/back-to-plan-a-benefit-show-naakka-aus-tears-ewiges-feuer/",
+    "price": "10€",
+    "event_type": "live_music",
+    "reasoning": "Benefit show featuring live punk and dark underground bands.",
+    "source_venue": "Lepakkomies"
+  },
+  {
+    "date": "2026-12-31",
+    "city": "Helsinki",
+    "venue": "Lepakkomies",
+    "title": "HEMMA RECORDS x LEPIS – UUSIVUOSI",
+    "genre": "Alternative",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/hemma-records-x-lepis-uusivuosi/",
+    "price": "10-15€",
+    "event_type": "live_music",
+    "reasoning": "New Year party collaboration with a record label featuring live music.",
+    "source_venue": "Lepakkomies"
+  },
+  {
+    "date": "2027-01-01",
+    "city": "Helsinki",
+    "venue": "Lepakkomies",
+    "title": "BLOODSTAINED METAL BATFEST – FRIDAY",
+    "genre": "Metal",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-friday/",
+    "price": "20-40€",
+    "event_type": "live_music",
+    "reasoning": "Metal festival day featuring multiple live bands.",
+    "source_venue": "Lepakkomies"
+  },
+  {
+    "date": "2027-01-02",
+    "city": "Helsinki",
+    "venue": "Semifinal Helsinki",
+    "title": "Kaikkeus, Vaasa Palaa",
+    "genre": "Rock / Indie",
+    "ticket_link": "https://tavastiaklubi.fi/events/2027-01-02/kaikkeus-vaasa-palaa/121615/",
+    "price": "14 €",
+    "event_type": "live_music",
+    "reasoning": "Live music concert featuring Kaikkeus and Vaasa Palaa.",
     "source_venue": "Semifinal"
   },
   {
     "date": "2027-01-02",
     "city": "Helsinki",
-    "venue": "Semifinal",
-    "title": "Kaikkeus, Vaasa Palaa",
-    "genre": "Rock / Indie",
-    "ticket_link": "https://tavastiaklubi.fi/events/2027-01-02/kaikkeus-vaasa-palaa/121615/",
-    "price": "14 € / 16 €",
+    "venue": "Lepakkomies",
+    "title": "BLOODSTAINED METAL BATFEST – SATURDAY",
+    "genre": "Metal",
+    "ticket_link": "https://www.lepis.fi/tapahtumat/bloodstained-metal-batfest-saturday/",
+    "price": "20-40€",
     "event_type": "live_music",
-    "reasoning": "Live concert featuring Kaikkeus and Vaasa Palaa.",
-    "source_venue": "Semifinal"
+    "reasoning": "Metal festival day featuring multiple live bands.",
+    "source_venue": "Lepakkomies"
   },
   {
     "date": "2027-01-07",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Muddy Moonshine, Northeast Gale, Psykentucky",
-    "genre": "Country / Blues / Rock",
+    "genre": "Country / Southern Rock / Blues",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-01-07/muddy-moonshine-northeast-gale-psykentucky/121730/",
-    "price": "12 € / 14 €",
+    "price": "12 €",
     "event_type": "live_music",
-    "reasoning": "Lineup of multiple live roots/rock bands.",
+    "reasoning": "Multiple bands performing live music.",
     "source_venue": "Semifinal"
   },
   {
     "date": "2027-01-08",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Einvigi, The Mist from the Mountains, Venenum Dei + DJ Melkor",
     "genre": "Metal",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-01-08/einvigi-the-mist-from-the-mountains-venunum-dei/120784/",
-    "price": "16 € / 18 €",
+    "price": "16 €",
     "event_type": "live_music",
-    "reasoning": "Metal bands live with a supporting DJ set.",
+    "reasoning": "Metal bands live with a DJ supporting.",
     "source_venue": "Semifinal"
   },
   {
@@ -570,9 +534,9 @@
     "title": "ALKUILLAN KONSERTTI: PEER GÜNT + BLINDBOÜND",
     "genre": "Hard Rock",
     "ticket_link": "https://www.tiketti.fi/peer-gunt-blindbound-kuudes-linja-helsinki-lippuja/121948",
-    "price": "30 €",
+    "price": "30€",
     "event_type": "live_music",
-    "reasoning": "An early evening concert featuring live hard rock bands Peer Günt and Blindboünd.",
+    "reasoning": "Concert featuring live performances by Peer Günt and Blindboünd.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -580,23 +544,23 @@
     "city": "Helsinki",
     "venue": "Olarin Panimo",
     "title": "The High Tydes (Levyjulkkarit), Röökipaikka",
-    "genre": "Rock/Indie",
+    "genre": "Indie / Rock",
     "ticket_link": "https://olarinpanimo.fi/tapahtuma/the-high-tydes-levyjulkkarit-rookipaikka/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Album release show (levyjulkkarit) featuring live music bands.",
+    "reasoning": "Album release show ('levyjulkkarit') featuring live acts The High Tydes and Röökipaikka.",
     "source_venue": "Olarin Panimo"
   },
   {
     "date": "2027-01-09",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Satu Lii, Hanhani",
-    "genre": "Indie / Pop",
+    "genre": "Indie / Singer-Songwriter",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-01-09/satu-lii-hanhani/122681/",
-    "price": "15 € / 17 €",
+    "price": "15 €",
     "event_type": "live_music",
-    "reasoning": "Live musical performance by Satu Lii and Hanhani.",
+    "reasoning": "Live performances by artists Satu Lii and Hanhani.",
     "source_venue": "Semifinal"
   },
   {
@@ -606,9 +570,9 @@
     "title": "ALKUILLAN KONSERTTI: BAD APPLES PLAYS GUNS N’ ROSES + MUSEO PLAYS MUSE",
     "genre": "Tribute / Rock",
     "ticket_link": "https://www.tiketti.fi/bad-apples-plays-guns-n-roses-museo-plays-muse-kuudes-linja-lippuja/121701",
-    "price": "14 €",
+    "price": "14€",
     "event_type": "live_music",
-    "reasoning": "A tribute concert featuring live sets by cover/tribute acts Bad Apples and Museo.",
+    "reasoning": "Tribute bands Bad Apples and Museo performing live.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -616,11 +580,11 @@
     "city": "Helsinki",
     "venue": "Olarin Panimo",
     "title": "Rotten Cacophony Vol.I",
-    "genre": "Metal/Extreme",
+    "genre": "Metal / Underground",
     "ticket_link": "https://olarinpanimo.fi/tapahtuma/rotten-cacophony-vol-i/",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Concert event/festival series featuring extreme music.",
+    "reasoning": "Underground music event series ('Rotten Cacophony Vol.I') featuring live musical acts.",
     "source_venue": "Olarin Panimo"
   },
   {
@@ -632,19 +596,19 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features named artists performing live.",
+    "reasoning": "Listed under upcoming gigs with band names.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-01-15",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Kuudesta Kymmeneen",
     "genre": "Unknown",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-01-15/kuudesta-kymmeneen/123013/",
-    "price": "16,50€ / 18€",
+    "price": "16,50€",
     "event_type": "live_music",
-    "reasoning": "Concert event listed in the music venue schedule.",
+    "reasoning": "Listed as a musical event/concert title in the venue's gig schedule.",
     "source_venue": "Semifinal"
   },
   {
@@ -652,11 +616,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: TAMARA LUONTO 10 V-JUHLAT + JONI EKMAN GROUP + ALBERT",
-    "genre": "Indie Rock / Punk",
+    "genre": "Rock / Punk",
     "ticket_link": "https://www.tiketti.fi/tamara-luonto-joni-ekman-group-albert-kuudes-linja-helsinki-lippuja/122065",
-    "price": "16 €",
+    "price": "16€",
     "event_type": "live_music",
-    "reasoning": "Anniversary concert featuring live bands Tamara Luonto, Joni Ekman Group, and Albert.",
+    "reasoning": "Anniversary concert with live bands Tamara Luonto, Joni Ekman Group, and Albert.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -668,7 +632,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Listed as a gig event with headliner Nobody.",
+    "reasoning": "Listed as a gig night with headliner.",
     "source_venue": "Club Underground"
   },
   {
@@ -676,11 +640,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: DEMONIC DEATH JUDGE – SEAWEED 10 YEAR ANNIVERSARY + SUNNIVA + ELEKTRUS EREKTUS",
-    "genre": "Metal / Stoner Rock",
+    "genre": "Metal / Stoner",
     "ticket_link": "https://www.tiketti.fi/demonic-death-judge-sunniva-elektrus-erektus-kuudes-linja-lippuja/121367",
-    "price": "15 €",
+    "price": "15€",
     "event_type": "live_music",
-    "reasoning": "Anniversary concert featuring live performances by Demonic Death Judge, Sunniva, and Elektrus Erektus.",
+    "reasoning": "Anniversary live concert featuring Demonic Death Judge, Sunniva, and Elektrus Erektus.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -688,11 +652,11 @@
     "city": "Vantaa",
     "venue": "Kulttuuritehdas Vernissa",
     "title": "Let's Get Waved: Levinsky, Toiset Kasvot, Punto Oscuro Djs (Rakkaudeton, JenniJay, Erbr)",
-    "genre": "Alternative / Indie / Electronic",
+    "genre": "Indie / Rock / Electronic",
     "ticket_link": "https://www.facebook.com/events/1822384915661285",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Event featuring live bands (Levinsky, Toiset Kasvot) alongside DJs, qualifying as a live music event under club/event series rules.",
+    "reasoning": "Club event featuring named live bands (Levinsky, Toiset Kasvot) alongside DJs, qualifying as live music under the rules.",
     "source_venue": "Skenesali"
   },
   {
@@ -704,19 +668,31 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Progressive music club featuring live bands Qumma connection and Neonorm.",
+    "reasoning": "Progressive club event featuring named live bands.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-01-22",
-    "city": "Tallinn",
-    "venue": "Klubi Tapper",
-    "title": "Intrepid – “Becoming” Tour Finale",
-    "genre": "Metal",
-    "ticket_link": "https://fienta.com/et/becoming?utm_id=97758_v0_s00_e0_tv4&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFyTDZDTzBrN3NrclczNG5ic3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH8g1-FQoP26PYPDtI3Sfrvl8UsR-YpCwBkQjy7cLrKJjE0uLIHB6xwydQTHb_aem_yndxxNVrQpNB0g8GGx_B-A",
-    "price": "20/25€",
+    "city": "Helsinki",
+    "venue": "Semifinal Helsinki",
+    "title": "Tajuttomat (Levyjulkkarit), Nicce",
+    "genre": "Rock / Pop",
+    "ticket_link": "https://tavastiaklubi.fi/events/2027-01-22/tajuttomat-levyjulkkarit-nicce/122990/",
+    "price": "12 €",
     "event_type": "live_music",
-    "reasoning": "Tour finale performance for the band Intrepid supporting their new EP.",
+    "reasoning": "Album release show (Levyjulkkarit) for Tajuttomat with Nicce.",
+    "source_venue": "Semifinal"
+  },
+  {
+    "date": "2027-01-22",
+    "city": "Tallinn",
+    "venue": "Tapper",
+    "title": "INTREPID – “Becoming” Tour Finale",
+    "genre": "Metal",
+    "ticket_link": "https://www.tapper.ee/event/intrepid-becoming-tour-finale/",
+    "price": "20/25/30€",
+    "event_type": "live_music",
+    "reasoning": "The event features a live band tour finale with supporting dark ambience acts, fitting the live_music category and metal genre based on context.",
     "source_venue": "Tapper"
   },
   {
@@ -726,9 +702,9 @@
     "title": "ALKUILLAN KONSERTTI: SPIRITUS MORTIS 40 V & LEVYJULKKARIT + CARDINALS FOLLY + MOUNT PALATINE + CASKETS OPEN",
     "genre": "Doom Metal",
     "ticket_link": "https://www.tiketti.fi/spiritus-mortis-cardinals-folly-mount-palatine-caskets-open-lippuja/122442",
-    "price": "17 €",
+    "price": "17€",
     "event_type": "live_music",
-    "reasoning": "Anniversary and album release concert featuring live doom metal bands Spiritus Mortis, Cardinals Folly, Mount Palatine, and Caskets Open.",
+    "reasoning": "Anniversary and album release concert featuring live doom metal bands.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -736,23 +712,23 @@
     "city": "Vantaa",
     "venue": "Skenesali",
     "title": "Whispered, Torchia",
-    "genre": "Metal",
+    "genre": "Melodic Death Metal",
     "ticket_link": "https://www.facebook.com/events/1680321313513592",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Features known metal bands Whispered and Torchia performing live.",
+    "reasoning": "Live metal concert featuring Whispered and Torchia.",
     "source_venue": "Skenesali"
   },
   {
     "date": "2027-01-23",
     "city": "Tallinn",
-    "venue": "Klubi Tapper",
+    "venue": "Tapper",
     "title": "Metaltraveli 27. sünnipäev!",
     "genre": "Metal",
-    "ticket_link": "https://metaltravel.net/et/trip/metaltravel-27/",
+    "ticket_link": "https://www.tapper.ee/event/metaltraveli-27-sunnipaev/",
     "price": "20/25€",
     "event_type": "live_music",
-    "reasoning": "An anniversary party celebrating Metaltravel at a metal venue, fitting the rule for musical anniversary/party events.",
+    "reasoning": "The event is an anniversary party for Metaltravel, which strongly implies a metal music event/concert night based on the name.",
     "source_venue": "Tapper"
   },
   {
@@ -764,19 +740,19 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Hardcore club featuring live bands Furial, Heathen hearts, and Grime eden.",
+    "reasoning": "Hardcore club featuring live bands.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-01-29",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Helsinski (Levyjulkkarit)",
-    "genre": "Rock / Indie",
+    "genre": "Unknown",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-01-29/helsinski-levyjulkkarit/120804/",
-    "price": "14 € / 16 €",
+    "price": "14 €",
     "event_type": "live_music",
-    "reasoning": "Album release show (levyjulkkarit).",
+    "reasoning": "Album release show (Levyjulkkarit).",
     "source_venue": "Semifinal"
   },
   {
@@ -784,11 +760,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: SARA PARKMAN (SE)",
-    "genre": "Folk",
+    "genre": "Folk / Nordic",
     "ticket_link": "https://www.tiketti.fi/sara-parkman-swe-kuudes-linja-helsinki-lippuja/121187",
-    "price": "22,50 €",
+    "price": "22,50€",
     "event_type": "live_music",
-    "reasoning": "An early evening concert featuring a live performance by Sara Parkman.",
+    "reasoning": "Solo live concert performance by Sara Parkman.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -800,7 +776,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features performing acts/artists KK and Hellman.",
+    "reasoning": "Listed as a standard gig night.",
     "source_venue": "Club Underground"
   },
   {
@@ -810,9 +786,9 @@
     "title": "ALKUILLAN KONSERTTI: PYRY LAAKSO + IRA",
     "genre": "Indie / Singer-Songwriter",
     "ticket_link": "https://www.tiketti.fi/pyry-laakso-ira-kuudes-linja-helsinki-lippuja/122066",
-    "price": "17 €",
+    "price": "17€",
     "event_type": "live_music",
-    "reasoning": "An early evening concert featuring live performances by Pyry Laakso and Ira.",
+    "reasoning": "Concert featuring live artists Pyry Laakso and Ira.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -824,7 +800,7 @@
     "ticket_link": "https://www.facebook.com/events/1089862393827667",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Lineup of extreme metal bands performing live.",
+    "reasoning": "Live extreme metal concert featuring multiple bands.",
     "source_venue": "Skenesali"
   },
   {
@@ -836,8 +812,20 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features live metal bands Kalmo and Temple of Salem.",
+    "reasoning": "Bands performing live.",
     "source_venue": "Club Underground"
+  },
+  {
+    "date": "2027-02-05",
+    "city": "Helsinki",
+    "venue": "Semifinal Helsinki",
+    "title": "Säilä, Lempi Elo, Krampus Vie!",
+    "genre": "Rock / Indie",
+    "ticket_link": "https://tavastiaklubi.fi/events/2027-02-05/saila-lempi-elo-krampus-vie/122989/",
+    "price": "13 €",
+    "event_type": "live_music",
+    "reasoning": "Live music concert with multiple artists.",
+    "source_venue": "Semifinal"
   },
   {
     "date": "2027-02-05",
@@ -846,9 +834,9 @@
     "title": "ALKUILLAN KONSERTTI: TERVEET KÄDET (SUBTERRA-LEVYJULKKARIT)",
     "genre": "Hardcore Punk",
     "ticket_link": "https://www.tiketti.fi/terveet-kadet-kuudes-linja-helsinki-lippuja/121702",
-    "price": "18 €",
+    "price": "18€",
     "event_type": "live_music",
-    "reasoning": "An album release concert featuring legendary hardcore punk band Terveet Kädet.",
+    "reasoning": "Album release live concert by legendary punk band Terveet Kädet.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -856,11 +844,11 @@
     "city": "Vantaa",
     "venue": "Skenesali",
     "title": "Nyrkki-Kyllikki + TOKOLA666",
-    "genre": "Rock / Punk",
+    "genre": "Punk / Rock",
     "ticket_link": "https://www.facebook.com/events/1056990060686367",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Live performance featuring musical acts Nyrkki-Kyllikki and TOKOLA666.",
+    "reasoning": "Live music event featuring two performing acts.",
     "source_venue": "Skenesali"
   },
   {
@@ -868,11 +856,11 @@
     "city": "Helsinki",
     "venue": "Club Underground",
     "title": "The foreshadowing (IT), Asphodelus",
-    "genre": "Doom Metal",
+    "genre": "Doom/Gothic Metal",
     "ticket_link": null,
     "price": "15 €",
     "event_type": "live_music",
-    "reasoning": "Features international and local live metal bands.",
+    "reasoning": "International metal bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -880,11 +868,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "ALKUILLAN KONSERTTI: JOSÉN PIMEÄ PUOLI",
-    "genre": "Alternative / Rock",
+    "genre": "Alternative",
     "ticket_link": "https://www.tiketti.fi/josen-pimea-puoli-kuudes-linja-helsinki-lippuja/122621",
-    "price": "30 €",
+    "price": "30€",
     "event_type": "live_music",
-    "reasoning": "An early evening concert featuring a live performance by Josén Pimeä Puoli.",
+    "reasoning": "Concert featuring live performance by Josén Pimeä Puoli.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -892,23 +880,23 @@
     "city": "Vantaa",
     "venue": "Skenesali",
     "title": "Grisforum, Whisper, Enragement, Intubation",
-    "genre": "Metal",
+    "genre": "Death Metal / Grindcore",
     "ticket_link": "https://www.facebook.com/events/1119327424342537",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Multiple metal/grind bands performing a live concert.",
+    "reasoning": "Live extreme metal gig featuring four bands.",
     "source_venue": "Skenesali"
   },
   {
     "date": "2027-02-12",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Aukusti Koivisto",
     "genre": "Singer-Songwriter / Pop",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-02-12/aukusti-koivisto/121417/",
-    "price": "22 € / 24 €",
+    "price": "22 €",
     "event_type": "live_music",
-    "reasoning": "Solo artist live concert.",
+    "reasoning": "Solo artist concert by Aukusti Koivisto.",
     "source_venue": "Semifinal"
   },
   {
@@ -920,7 +908,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Gig event featuring Mongrols.",
+    "reasoning": "Gig night with bands.",
     "source_venue": "Club Underground"
   },
   {
@@ -932,7 +920,7 @@
     "ticket_link": "https://www.facebook.com/events/1371931448207513",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Artist performance listed in a live music venue schedule.",
+    "reasoning": "Artist performance at a live music venue.",
     "source_venue": "Skenesali"
   },
   {
@@ -944,7 +932,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Gig event featuring Karusalem.",
+    "reasoning": "Gig night with bands.",
     "source_venue": "Club Underground"
   },
   {
@@ -956,7 +944,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features live metal bands.",
+    "reasoning": "Metal bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -968,7 +956,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event listing.",
+    "reasoning": "Listed on the venue's gig schedule.",
     "source_venue": "Club Underground"
   },
   {
@@ -980,19 +968,19 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Death metal club event from the footer list.",
+    "reasoning": "Death metal club event listed at the bottom.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-02-27",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "MOMO",
     "genre": "Unknown",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-02-27/momo/121407/",
-    "price": "15 € / 17 €",
+    "price": "15 €",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring MOMO.",
+    "reasoning": "Live concert event featuring MOMO.",
     "source_venue": "Semifinal"
   },
   {
@@ -1004,7 +992,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event listing.",
+    "reasoning": "Gig night with bands.",
     "source_venue": "Club Underground"
   },
   {
@@ -1016,7 +1004,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring BOOT and Ill Geader.",
+    "reasoning": "Listed as a live music event with performing acts.",
     "source_venue": "Club Underground"
   },
   {
@@ -1028,19 +1016,19 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live gig featuring multiple bands.",
+    "reasoning": "Multiple bands performing live.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-03-13",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "The Arki",
     "genre": "Rock",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-03-13/the-arki/121626/",
-    "price": "13 € / 15 €",
+    "price": "13 €",
     "event_type": "live_music",
-    "reasoning": "Band performance live at the venue.",
+    "reasoning": "Live gig by The Arki.",
     "source_venue": "Semifinal"
   },
   {
@@ -1052,7 +1040,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live gig event.",
+    "reasoning": "Gig night with bands.",
     "source_venue": "Club Underground"
   },
   {
@@ -1060,23 +1048,23 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "SVART RIDÅ (SE)",
-    "genre": "Post-Punk / Alternative",
+    "genre": "Rock",
     "ticket_link": "https://www.tiketti.fi/svart-rida-se-kuudes-linja-helsinki-lippuja/122967",
-    "price": "29 €",
+    "price": "29€",
     "event_type": "live_music",
-    "reasoning": "A live concert event featuring Swedish band Svart Ridå.",
+    "reasoning": "Live concert by Svart Ridå.",
     "source_venue": "Kuudes Linja"
   },
   {
     "date": "2027-03-19",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Pro Widow - 20 Years",
     "genre": "Rock / Metal",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-03-19/pro-widow-20-years/122982/",
-    "price": "15 € / 20 €",
+    "price": "15 €",
     "event_type": "live_music",
-    "reasoning": "Anniversary concert celebration for the band Pro Widow.",
+    "reasoning": "Anniversary concert celebration (20 Years) for band Pro Widow.",
     "source_venue": "Semifinal"
   },
   {
@@ -1088,19 +1076,31 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live gig event.",
+    "reasoning": "Gig night with bands.",
+    "source_venue": "Club Underground"
+  },
+  {
+    "date": "2027-03-20",
+    "city": "Helsinki",
+    "venue": "Club Underground",
+    "title": "Airuet, TBA, TBA",
+    "genre": "Unknown",
+    "ticket_link": null,
+    "price": "10 €",
+    "event_type": "live_music",
+    "reasoning": "Gig night with bands.",
     "source_venue": "Club Underground"
   },
   {
     "date": "2027-04-03",
     "city": "Helsinki",
     "venue": "Club Underground",
-    "title": "Stuka, Aktahartos, Oppressor",
-    "genre": "Metal/Rock",
+    "title": "Stuka, Aktahartos, Sortaja",
+    "genre": "Unknown",
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring multiple bands.",
+    "reasoning": "Multiple bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -1112,7 +1112,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live gig event.",
+    "reasoning": "Listed on the gig schedule.",
     "source_venue": "Club Underground"
   },
   {
@@ -1130,13 +1130,13 @@
   {
     "date": "2027-04-20",
     "city": "Helsinki",
-    "venue": "Semifinal",
+    "venue": "Semifinal Helsinki",
     "title": "Tramhaus (NL)",
     "genre": "Post-Punk",
     "ticket_link": "https://tavastiaklubi.fi/events/2027-04-20/tramhaus-nl/119101/",
-    "price": "20 € / 22 €",
+    "price": "20 €",
     "event_type": "live_music",
-    "reasoning": "International touring punk band Tramhaus from the Netherlands performing live.",
+    "reasoning": "International touring punk band Tramhaus performing live.",
     "source_venue": "Semifinal"
   },
   {
@@ -1144,11 +1144,11 @@
     "city": "Helsinki",
     "venue": "Club Underground",
     "title": "Stain, Grimeworm",
-    "genre": "Metal/Rock",
+    "genre": "Metal/Hardcore",
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring Stain and Grimeworm.",
+    "reasoning": "Bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -1156,11 +1156,11 @@
     "city": "Helsinki",
     "venue": "Kuudes Linja",
     "title": "WINDHAND (US)",
-    "genre": "Doom Metal / Stoner Rock",
+    "genre": "Doom Metal",
     "ticket_link": "https://www.tiketti.fi/windhand-us-kuudes-linja-helsinki-lippuja/122689",
-    "price": "30,50 €",
+    "price": "30,50€",
     "event_type": "live_music",
-    "reasoning": "A live concert event featuring American doom metal band Windhand.",
+    "reasoning": "Live concert by doom metal band Windhand.",
     "source_venue": "Kuudes Linja"
   },
   {
@@ -1172,7 +1172,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features multiple live bands.",
+    "reasoning": "Bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -1184,7 +1184,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Features live metal bands Stormgrey and Bloodride.",
+    "reasoning": "Metal bands performing live.",
     "source_venue": "Club Underground"
   },
   {
@@ -1196,7 +1196,7 @@
     "ticket_link": null,
     "price": "10 €",
     "event_type": "live_music",
-    "reasoning": "Live music event featuring Mururoa Attack.",
+    "reasoning": "International band gig event.",
     "source_venue": "Club Underground"
   }
 ]
