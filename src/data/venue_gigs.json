@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "city": "Helsinki",
-    "venue": "Semifinal",
-    "title": "5",
-    "genre": "Unknown",
-    "ticket_link": "https://tavastiaklubi.fi/events/2026-12-15/5/123081/",
-    "price": null,
-    "event_type": "live_music",
-    "reasoning": "Listed as an event on the venue calendar, assumed live music based on venue context.",
-    "source_venue": "Semifinal"
-  },
-  {
     "date": "2026-12-16",
     "city": "Helsinki",
     "venue": "Bar Loose",
@@ -230,13 +218,13 @@
   {
     "date": "2026-12-19",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Koukeroisuus on kivaa -klubi vol. 2: Overhead, Misty Mountain Foundation, Featherfoot",
-    "genre": "Prog Rock / Progressive",
+    "genre": "Rock / Prog Rock",
     "ticket_link": "https://www.facebook.com/events/974927712319492",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Featured multiple live bands (Overhead, Misty Mountain Foundation, Featherfoot) under a club heading.",
+    "reasoning": "Labeled live_music because it features named live bands (Overhead, Misty Mountain Foundation, Featherfoot) performing at a club night.",
     "source_venue": "Skenesali"
   },
   {
@@ -616,11 +604,11 @@
     "city": "Vantaa",
     "venue": "Kulttuuritehdas Vernissa",
     "title": "Let's Get Waved: Levinsky, Toiset Kasvot, Punto Oscuro Djs (Rakkaudeton, JenniJay, Erbr)",
-    "genre": "Indie / Alternative / Electronic",
+    "genre": "Indie / Club",
     "ticket_link": "https://www.facebook.com/events/1822384915661285",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Event featuring live bands (Levinsky, Toiset Kasvot) alongside DJs.",
+    "reasoning": "Labeled live_music because it features named live bands (Levinsky, Toiset Kasvot) alongside DJs.",
     "source_venue": "Skenesali"
   },
   {
@@ -686,13 +674,13 @@
   {
     "date": "2027-01-23",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Whispered, Torchia",
-    "genre": "Melodic Death Metal / Metal",
+    "genre": "Metal",
     "ticket_link": "https://www.facebook.com/events/1680321313513592",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Concert featuring metal bands Whispered and Torchia.",
+    "reasoning": "Labeled live_music as it features live metal bands Whispered and Torchia.",
     "source_venue": "Skenesali"
   },
   {
@@ -782,13 +770,13 @@
   {
     "date": "2027-01-30",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Azgaroth, Karelian Warcry, Withering Emptiness",
-    "genre": "Black Metal / Extreme Metal",
+    "genre": "Metal",
     "ticket_link": "https://www.facebook.com/events/1089862393827667",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Live gig featuring black/extreme metal bands.",
+    "reasoning": "Labeled live_music due to multiple metal bands performing.",
     "source_venue": "Skenesali"
   },
   {
@@ -830,13 +818,13 @@
   {
     "date": "2027-02-05",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Nyrkki-Kyllikki + TOKOLA666",
     "genre": "Punk / Rock",
     "ticket_link": "https://www.facebook.com/events/1056990060686367",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Live music concert featuring punk/rock acts.",
+    "reasoning": "Labeled live_music for live band performances.",
     "source_venue": "Skenesali"
   },
   {
@@ -866,13 +854,13 @@
   {
     "date": "2027-02-06",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Grisforum, Whisper, Enragement, Intubation",
-    "genre": "Death Metal / Grindcore",
+    "genre": "Metal / Extreme Metal",
     "ticket_link": "https://www.facebook.com/events/1119327424342537",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Metal gig featuring multiple extreme metal bands.",
+    "reasoning": "Labeled live_music as it features multiple live metal acts.",
     "source_venue": "Skenesali"
   },
   {
@@ -880,11 +868,11 @@
     "city": "Vantaa",
     "venue": "Kulttuuritehdas Vernissa",
     "title": "Indie Fest VIII: Lempi Elo, Hardly Sisters, Kadi Vija",
-    "genre": "Indie Pop / Indie Folk",
+    "genre": "Indie",
     "ticket_link": "https://www.facebook.com/events/2544052782748601",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Indie music festival featuring live artists Lempi Elo, Hardly Sisters, and Kadi Vija.",
+    "reasoning": "Labeled live_music as it is an indie festival featuring multiple live acts.",
     "source_venue": "Skenesali"
   },
   {
@@ -914,13 +902,13 @@
   {
     "date": "2027-02-13",
     "city": "Vantaa",
-    "venue": "Myyrmäen Skenesali",
+    "venue": "Skenesali",
     "title": "Samuell",
     "genre": "Unknown",
     "ticket_link": "https://www.facebook.com/events/1371931448207513",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Solo artist live performance.",
+    "reasoning": "Labeled live_music as Samuell is a performing artist at the venue.",
     "source_venue": "Skenesali"
   },
   {
@@ -928,11 +916,11 @@
     "city": "Vantaa",
     "venue": "Kulttuuritehdas Vernissa",
     "title": "Bloody Valentines -klubi: Blackment, Black Royal, Malummeh, Re-armed",
-    "genre": "Metal / Heavy Metal",
+    "genre": "Metal",
     "ticket_link": null,
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Metal club night featuring multiple live metal bands.",
+    "reasoning": "Labeled live_music for a metal club night featuring several live bands.",
     "source_venue": "Skenesali"
   },
   {
@@ -946,6 +934,18 @@
     "event_type": "live_music",
     "reasoning": "Band lineup format indicating a gig.",
     "source_venue": "Club Underground"
+  },
+  {
+    "date": "2027-02-19",
+    "city": "Vantaa",
+    "venue": "Skenesali",
+    "title": "Acoustenced & Ehdonalainen - We Still Play Sentenced",
+    "genre": "Metal / Acoustic",
+    "ticket_link": "https://www.facebook.com/events/1947454903087960",
+    "price": null,
+    "event_type": "live_music",
+    "reasoning": "Labeled live_music for live tribute/cover performance of Sentenced.",
+    "source_venue": "Skenesali"
   },
   {
     "date": "2027-02-19",
@@ -1052,7 +1052,7 @@
     "ticket_link": "https://www.facebook.com/events/29165764059781589",
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Rap night featuring live hip hop acts and a DJ.",
+    "reasoning": "Labeled live_music because it features live rap acts and performers.",
     "source_venue": "Skenesali"
   },
   {
@@ -1093,6 +1093,18 @@
   },
   {
     "date": "2027-03-19",
+    "city": "Vantaa",
+    "venue": "Skenesali",
+    "title": "Androids, Devil Dog Road, Karahka",
+    "genre": "Rock",
+    "ticket_link": "https://www.facebook.com/events/1711565757421843",
+    "price": null,
+    "event_type": "live_music",
+    "reasoning": "Labeled live_music featuring multiple rock bands.",
+    "source_venue": "Skenesali"
+  },
+  {
+    "date": "2027-03-19",
     "city": "Helsinki",
     "venue": "Club Underground",
     "title": "Lights to remain, TBA, TBA",
@@ -1114,6 +1126,18 @@
     "event_type": "live_music",
     "reasoning": "Band lineup format indicating a gig.",
     "source_venue": "Club Underground"
+  },
+  {
+    "date": "2027-04-02",
+    "city": "Vantaa",
+    "venue": "Skenesali",
+    "title": "good boys - VEACE TOUR",
+    "genre": "Indie / Rock",
+    "ticket_link": "https://www.facebook.com/events/1099286689803255",
+    "price": null,
+    "event_type": "live_music",
+    "reasoning": "Labeled live_music for a touring band/artist event.",
+    "source_venue": "Skenesali"
   },
   {
     "date": "2027-04-03",
@@ -1168,11 +1192,11 @@
     "city": "Vantaa",
     "venue": "Kulttuuritehdas Vernissa",
     "title": "Vernissa Rhythm & Roots: Moska, Urkuvaurio",
-    "genre": "Roots / Rhythm & Blues / Folk",
+    "genre": "Roots / Folk",
     "ticket_link": null,
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Roots music event featuring live groups Moska and Urkuvaurio.",
+    "reasoning": "Labeled live_music featuring live roots music bands.",
     "source_venue": "Skenesali"
   },
   {
@@ -1244,7 +1268,7 @@
     "ticket_link": null,
     "price": null,
     "event_type": "live_music",
-    "reasoning": "Synthesizer-focused festival featuring a live performance by SamulilumaS.",
+    "reasoning": "Labeled live_music as it includes live synthesizer performances and showcases.",
     "source_venue": "Skenesali"
   },
   {
